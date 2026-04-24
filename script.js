@@ -1,0 +1,3 @@
+function showMessage() {
+    document.getElementById("message").innerText = "I’m really sorry for everything. From now on, I’ll make sure I don’t do anything that hurts you. I promise I’ll try to change my behavior and be better for you. When you get angry, it doesn’t feel good to me—I don’t like seeing you upset, especially because of me. You mean a lot to me, and I truly want to make things right between us. ❤️";
+}
